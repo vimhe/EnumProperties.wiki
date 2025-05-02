@@ -2,7 +2,7 @@ Welcome to the EnumProperties wiki!
 
 # How to  enable plugins .
 
- 1. Buy plugins "Dynamic Properties based on Enum", and download it  , Add to My Library on Fab
+ 1. Buy plugins "Property Editor Tool", and download it  , Add to My Library on Fab
  2. Open Epic Game Launcher, Find Library, Refresh Fab Library, Find "EnumProperties" Install to Engine
  3. Open Unreal Project, Open Editor -> Plugins, Find "EnumProperties" and Enable it.
 
